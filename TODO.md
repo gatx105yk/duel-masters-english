@@ -371,7 +371,7 @@ wrong count of one deck's names, which is why the file exists, so leave them vis
 
 ---
 
-## Uncovered, found on the news index
+## Was uncovered on the news index, now done
 
 **Done 29 November: the whole monthly series is on the calendar.** `news/15789` (August),
 `news/16031` (September), `news/16522` (November) and `news/16684` (December) now have rows;
