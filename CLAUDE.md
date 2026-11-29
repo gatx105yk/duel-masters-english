@@ -160,6 +160,17 @@ tournament row, reasoned from the rows already on the calendar: October's was pr
 being added, so the month between them was the gap. The publisher posts one of those notices **every
 month**, and August and September were missing too — three months, not one. Listing the index took a
 single pass and answered it, and the same mistake is available for every recurring thing here.
+
+**It then happened again the same night, in the fix for it.** The calendar's new deck-build-cup row
+said "the third run of the same campaign", because the index was paged until three of those notices
+had been found and then stopped. **Walked to the end — 171 pages, 1,850 items, 404 on page 172 — the
+index holds 32 of them**, so it was the 32nd run. **The stopping condition when enumerating a series
+is the 404, not the first plausible answer.** The same walk made two other claims countable instead
+of assumed: the monthly tournament notices number **54 and are unbroken** (take the month out of each
+title, walk the list, every step goes back exactly one month, no gap and no repeat, `12月度` back to
+`7月度` at `news/3625`), and the build cup's `結果発表` notices stop at `news/10604` with **13 runs
+opened since**, so a results notice is a practice that ended rather than one still pending. A partial
+walk gives none of that, and reads exactly like a complete one.
 **`TODO.md` had already written the gap down** — in as many words, that the monthly series before
 November was never covered and that September's was not on the calendar — so the claim was written
 from the rows of one page without opening the file that holds the standing gaps. That is the file
@@ -173,7 +184,8 @@ monthly tournament notices: all 45 lines, and September through December differ 
 **seven** lines that are nothing but month names, stamps, windows and fulfilment dates — while
 **August differs on ten**, because two of its prize cards and its playmat line are different. Reading
 them would have produced "the prizes are the same every month", which was wrong one month back, and
-the three deck-build-cup notices came back 35 lines each with five differing lines on the same run.
+the three most recent deck-build-cup notices came back 35 lines each with five differing lines on the
+same run.
 When a notice turns out to be a template, say so and write the detail once; when one breaks the
 template, the diff is what hands you the break.
 

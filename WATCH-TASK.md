@@ -682,9 +682,11 @@ Measured 29 November 2026:
   stamp, opening line, window, prize heading, two fulfilment dates. **Aug vs Oct: 10** — the extra
   three are a different level PR card, a different participation card, and a playmat named outright
   instead of one of two drawn. So the prize text changed at September and has held since.
-- **Deck build cup** `news/15749` Jul · `16188` Sep · `16694` Nov — **35 lines each, 5 differing**:
-  the stamp, the window, and the pack name in the three places it appears. All three posted
-  **1:00 PM on a Saturday**.
+- **Deck build cup** — the three most recent of **32**, `news/15749` Jul · `16188` Sep · `16694` Nov
+  — **35 lines each, 5 differing**: the stamp, the window, and the pack name in the three places it
+  appears. All three posted **1:00 PM on a Saturday**. The campaign also used to get a
+  `結果発表！` notice; there are **19** of those and the newest is `news/10604`, with **13 runs
+  opened since**, so do not tell a reader to expect one.
 
 **The notice body carries its own posting stamp** (`2026年11月28日（土）9:00 AM`), right under the
 title, so there is no need to infer a publication time from the index. Those stamps are **not** all
@@ -692,3 +694,15 @@ title, so there is no need to infer a publication time from the index. Those sta
 
 **To ask whether a recurring thing is missing from the site, list the publisher's index**, paging
 `/news/page/N/` and filtering the titles — not the site's own pages. The series is the index.
+
+**Walk it to the end.** `/news/` is page 1 and `/news/page/N/` thereafter; as of 30 November 2026 it
+runs to **page 171, 1,850 items**, and page 172 returns **404**. That 404 is the stopping condition.
+A walk that stops when it has found enough matches gives a number that looks like a total and is not:
+on 30 November that produced "the third run" for a campaign on its 32nd. Chunk the loop — about
+12–20 pages per in-page call, accumulating into a `window` object — because the whole walk does not
+fit inside one CDP evaluate and the tab freezes if you try.
+
+Counts from that walk, for comparison next time: **54** `N月度公認大会開催！` (unbroken, `12月度`
+back to `7月度` at `news/3625`), **32** `「#デュエプレデッキビルド杯」開催！`, **19**
+`「#デュエプレデッキビルド杯」結果発表！`. **Older titles use full-width digits** — `９月度`, not
+`9月度` — so normalise before matching a month number.
