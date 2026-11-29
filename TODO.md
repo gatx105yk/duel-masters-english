@@ -373,13 +373,19 @@ wrong count of one deck's names, which is why the file exists, so leave them vis
 
 ## Uncovered, found on the news index
 
-**`news/16522`, 23 October: 「11月度公認大会開催！」** **Timestamped 6:00 PM, not the 17:00 slot — read 31 October; one of twelve October notices that are not at 17:00, now tabulated in `WATCH-TASK.md`.** — November's official tournaments. Found during
-the pre-push source check on 26 October and **it is nowhere on this site**: not the calendar, not this
-file. It is the newest item on the news index, so nothing has been published since it.
+**Done 29 November: the whole monthly series is on the calendar.** `news/15789` (August),
+`news/16031` (September), `news/16522` (November) and `news/16684` (December) now have rows;
+October's was already there from 29 September. They are rows, not articles, and the prize detail is
+written once because the notice is a template — five notices, 45 lines each, seven differing lines
+per comparison, except August, which differs on ten and is the one month whose prizes are not the
+current set. `WATCH-TASK.md` has the recipe and the measurements.
 
-Probably a calendar entry rather than an article, and the monthly series before it was never covered
-either, which is its own gap. **Read the notice before deciding** — the September equivalent is not on
-the calendar, so there is no precedent here to copy.
+**One thing to carry forward from how this went.** The first version of the calendar note said
+November was *the only* month missing. **This file already said otherwise** — it said in as many
+words that the monthly series before it was never covered either and that the September equivalent
+was not on the calendar. The claim was written from the calendar's rows without opening the file
+that holds the standing gaps, which is what `CLAUDE.md` opens by telling you to do. The index pass
+that corrected it would not have been needed.
 
 ---
 

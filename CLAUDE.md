@@ -160,6 +160,10 @@ tournament row, reasoned from the rows already on the calendar: October's was pr
 being added, so the month between them was the gap. The publisher posts one of those notices **every
 month**, and August and September were missing too — three months, not one. Listing the index took a
 single pass and answered it, and the same mistake is available for every recurring thing here.
+**`TODO.md` had already written the gap down** — in as many words, that the monthly series before
+November was never covered and that September's was not on the calendar — so the claim was written
+from the rows of one page without opening the file that holds the standing gaps. That is the file
+this document's own table says to read when picking up work.
 **Enumerate the source, then diff it against the site.** `check.py` does this for the sitemap, in both
 directions, for exactly this reason.
 
