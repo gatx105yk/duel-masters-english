@@ -684,9 +684,18 @@ Measured 29 November 2026:
   instead of one of two drawn. So the prize text changed at September and has held since.
 - **Deck build cup** — the three most recent of **32**, `news/15749` Jul · `16188` Sep · `16694` Nov
   — **35 lines each, 5 differing**: the stamp, the window, and the pack name in the three places it
-  appears. All three posted **1:00 PM on a Saturday**. The campaign also used to get a
-  `結果発表！` notice; there are **19** of those and the newest is `news/10604`, with **13 runs
-  opened since**, so do not tell a reader to expect one.
+  appears. All three posted **1:00 PM on a Saturday**. **Only those three are 35 lines** — the
+  other 29 run **46 to 62**, because the notice was rebuilt into its short form between May and
+  July 2026, so never diff this form against anything older than `news/15749`.
+  All 32 opened and checked: **32 distinct posting stamps, date order the same as article-number
+  order**, so one notice is one run; gaps **1.8–2.3 months** from January 2022 on (2.9 and 4.7
+  before that), oldest `news/1560` of 10 June 2021. **The window shape is not constant** — 8 to 15
+  days, closing on a Sunday in only 14 of the 32 (Monday 9, Saturday 4, Thursday 4, Tuesday 1) — so a
+  Saturday open and a Sunday close, 9 days counting both ends, is the current form and not a rule to
+  assert. It does open on the posting day in 30 of 32;
+  the two exceptions were posted 11:50 PM on a Friday and open next morning. The campaign also used to get a `結果発表！` notice; there are
+  **19** of those and the newest is `news/10604` of 23 October 2024, with **13 runs opened since
+  that date**, so do not tell a reader to expect one.
 
 **The notice body carries its own posting stamp** (`2026年11月28日（土）9:00 AM`), right under the
 title, so there is no need to infer a publication time from the index. Those stamps are **not** all
