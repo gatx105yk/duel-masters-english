@@ -667,3 +667,28 @@ reader checks it and then finds out elsewhere that something happened last week.
 - Card names copied, never retyped — 課 and 誣 are different characters (「誣」の頂 ウェディング・イノセンス)
 - Engagement figures if the reaction is the story
 - The URL, for the sources list
+
+## Diff sibling notices instead of reading them
+
+Recurring notices — the monthly `N月度公認大会`, the `#デュエプレデッキビルド杯` runs — are
+templates with a few fields swapped. Fetch two or more, take `main`'s `innerText`, split on
+newlines, trim, drop blanks, and print the lines each has that the others do not. Reading them
+side by side does not reliably find the one that is different; this does, in one pass.
+
+Measured 29 November 2026:
+
+- **Monthly tournaments** `news/15789` Aug · `16031` Sep · `16292` Oct · `16522` Nov · `16684` Dec
+  — **45 lines each**. Sep/Nov/Dec vs Oct: **7 differing lines**, all of them month name, posting
+  stamp, opening line, window, prize heading, two fulfilment dates. **Aug vs Oct: 10** — the extra
+  three are a different level PR card, a different participation card, and a playmat named outright
+  instead of one of two drawn. So the prize text changed at September and has held since.
+- **Deck build cup** `news/15749` Jul · `16188` Sep · `16694` Nov — **35 lines each, 5 differing**:
+  the stamp, the window, and the pack name in the three places it appears. All three posted
+  **1:00 PM on a Saturday**.
+
+**The notice body carries its own posting stamp** (`2026年11月28日（土）9:00 AM`), right under the
+title, so there is no need to infer a publication time from the index. Those stamps are **not** all
+17:00: across the five tournament notices they are 6:00 PM, 12:00 PM, 6:00 PM, 6:00 PM, 9:00 AM.
+
+**To ask whether a recurring thing is missing from the site, list the publisher's index**, paging
+`/news/page/N/` and filtering the titles — not the site's own pages. The series is the index.

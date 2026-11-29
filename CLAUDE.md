@@ -154,6 +154,25 @@ thing worth keeping: **the search
 engine splits a keyword on a space and matches either token**, so `超煉獄魔弾 DOOM` returns 10 — the
 same ten as `DOOM` alone — while `超煉獄魔弾` returns 0. `WATCH-TASK.md` has it.
 
+**A claim that a series is complete is checked against the publisher's index, never against this
+site.** On 29 November a note published here said November was *the only* month missing a sanctioned-
+tournament row, reasoned from the rows already on the calendar: October's was present, December's was
+being added, so the month between them was the gap. The publisher posts one of those notices **every
+month**, and August and September were missing too — three months, not one. Listing the index took a
+single pass and answered it, and the same mistake is available for every recurring thing here.
+**Enumerate the source, then diff it against the site.** `check.py` does this for the sitemap, in both
+directions, for exactly this reason.
+
+**Sibling notices are worth diffing line against line, and it is cheap.** Fetch each, split on
+newlines, trim, drop blanks, and print the lines each has that the other does not. Done to the five
+monthly tournament notices: all 45 lines, and September through December differ from October on
+**seven** lines that are nothing but month names, stamps, windows and fulfilment dates — while
+**August differs on ten**, because two of its prize cards and its playmat line are different. Reading
+them would have produced "the prizes are the same every month", which was wrong one month back, and
+the three deck-build-cup notices came back 35 lines each with five differing lines on the same run.
+When a notice turns out to be a template, say so and write the detail once; when one breaks the
+template, the diff is what hands you the break.
+
 **And ask which side of a boundary each figure is on.** A season change or a card change splits a
 window, and a figure from the wrong side of it reads as evidence. "Earlier" and "previous" are free;
 **"before the change" is a dated claim and costs a check.** `EDITORIAL.md` has the case, which happened
@@ -218,6 +237,12 @@ Two rules out of it:
   A size is a weaker test even when the units match, because it cannot say *which* change
   landed. If a size is used anyway, compare characters with characters: in Python,
   `len(open(p, encoding='utf-8').read())`, never `wc -c`.
+- **Normalise whitespace in the string you test for.** The source is hard-wrapped, so a sentence
+  that reads as one line has a newline and six spaces in the middle of it. On 29 November a poll
+  reported one of five strings missing from a deploy that was complete, because the test string was
+  copied from the prose and the file had `three months were\n      missing`. Collapse runs of
+  whitespace on both sides — `t.replace(/\s+/g,' ')` — or test a fragment short enough to sit on one
+  line. A false negative here reads exactly like a failed deploy.
 - **A Pages build can take longer than a few minutes.** This one finished about five minutes
   after the push, which was after the polling gave up. Before reporting a deploy as failed,
   read the `last-modified` header — it dates the build — and say what time the check was made.
