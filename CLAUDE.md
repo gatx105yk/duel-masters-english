@@ -189,6 +189,20 @@ same run.
 When a notice turns out to be a template, say so and write the detail once; when one breaks the
 template, the diff is what hands you the break.
 
+**Name the thing you measured, not a looser word for it.** On 30 November the twinpact page said
+"nothing went out under **the tag** on the 28th". What had been measured was the bracketed heading
+`【#デュエプレツインパクト カード情報】`, which indeed did not appear that day. **The hashtag inside
+it went out three times on the 28th** — two skin posts and a campaign announcement — so the sentence
+was false in the only reading a reader has. A heading that contains a tag is not the tag; a search
+string is not a card; a window is not a series. The classifier run is worthless if the sentence
+above it widens what was classified, and **this is the same shape as the 21 November error**: the
+summary claimed more than the thing underneath it supported. When the measurement was of A, the
+sentence says A, and if A needs explaining, explain it rather than reaching for the shorter word.
+
+Measuring the looser thing too is usually cheap and usually better: 45 posts in the window, 27
+carrying the hashtag, 4 of those using the heading, and the other 23 turned out to be the pack's
+general promotion — which is a more interesting finding than the sentence it replaced.
+
 **And ask which side of a boundary each figure is on.** A season change or a card change splits a
 window, and a figure from the wrong side of it reads as evidence. "Earlier" and "previous" are free;
 **"before the change" is a dated claim and costs a check.** `EDITORIAL.md` has the case, which happened

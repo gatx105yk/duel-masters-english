@@ -715,3 +715,25 @@ Counts from that walk, for comparison next time: **54** `N月度公認大会開�
 back to `7月度` at `news/3625`), **32** `「#デュエプレデッキビルド杯」開催！`, **19**
 `「#デュエプレデッキビルド杯」結果発表！`. **Older titles use full-width digits** — `９月度`, not
 `9月度` — so normalise before matching a month number.
+
+## The account's tag and the account's heading are different things
+
+Card posts in a reveal run carry a **bracketed heading** —
+`【#デュエプレツインパクト カード情報】` — and the **bare hashtag** `#デュエプレツインパクト` is
+used much more widely. Counting one and calling it the other has already gone wrong once. Classify
+by `/【#<tag>\s*カード情報】/` for card posts and by plain `includes('#<tag>')` for the tag.
+
+Measured 30 November 2026, timeline from 25 Nov 18:00 to 29 Nov 20:30, **45 posts**: **27** carry
+the hashtag, **4** use the heading (two on the 27th, two on the 29th — the two （PCC） cards being
+re-advertised after release), and the remaining **23** are release promotion: 2 on the 25th, **14 on
+release day**, 2, 3, 2 after. Skin introductions, shop and campaign notices, maintenance posts and
+the deck-build-cup announcement all carry the hashtag.
+
+**Harvesting:** scroll and accumulate into a `Map` keyed by each article's `datetime`, keeping the
+longest text seen for a key — a short grab can catch a truncated article. Strip the leading
+`…@dmps_info · <relative time> ` before matching a `【…】` heading, or the account's own
+`【デュエプレ公式】` is what your bracket regex finds.
+
+**x.com blocks cross-origin `fetch`.** Deploy verification has to run from a tab already on
+`duelmasters.editioncompass.com`, not from the X tab — from X it fails with `TypeError: Failed to
+fetch`, which looks like the site being down and is not.
