@@ -199,9 +199,21 @@ above it widens what was classified, and **this is the same shape as the 21 Nove
 summary claimed more than the thing underneath it supported. When the measurement was of A, the
 sentence says A, and if A needs explaining, explain it rather than reaching for the shorter word.
 
-Measuring the looser thing too is usually cheap and usually better: 45 posts in the window, 27
-carrying the hashtag, 4 of those using the heading, and the other 23 turned out to be the pack's
-general promotion — which is a more interesting finding than the sentence it replaced.
+Measuring the looser thing too is usually cheap and usually better: the hashtag turned out to be
+the whole release's tag while the heading stayed a card-post heading, which is a more interesting
+finding than the sentence it replaced.
+
+**And a boundary set by where the reading stopped is not a boundary of the thing read.** The note
+written to fix the above said "45 posts, 27 carrying the hashtag" over a window beginning at
+25 November 18:00. The window began mid-day, so that day's figure was most of a day reported as a
+day — 2 where the whole day is 4 — and the next day was 14 where it is 15, because the scroll had
+not loaded every post. **45 was a count of what had been loaded**, printed as a count of what the
+account posted. The fix is to read to a boundary of the thing itself (whole days, the end of an
+index, the close of a window) and to check continuity inside the span before trusting it: the gaps
+between consecutive posts were printed and all of them are overnight, which is what makes 94 posts
+over eight days a figure rather than a sample. Three errors in one night — the heading called a tag,
+the series paged until it looked complete, the window ending where the scrolling did — are the same
+error about where a measurement's edges are.
 
 **And ask which side of a boundary each figure is on.** A season change or a card change splits a
 window, and a figure from the wrong side of it reads as evidence. "Earlier" and "previous" are free;

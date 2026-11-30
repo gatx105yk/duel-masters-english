@@ -723,11 +723,24 @@ Card posts in a reveal run carry a **bracketed heading** —
 used much more widely. Counting one and calling it the other has already gone wrong once. Classify
 by `/【#<tag>\s*カード情報】/` for card posts and by plain `includes('#<tag>')` for the tag.
 
-Measured 30 November 2026, timeline from 25 Nov 18:00 to 29 Nov 20:30, **45 posts**: **27** carry
-the hashtag, **4** use the heading (two on the 27th, two on the 29th — the two （PCC） cards being
-re-advertised after release), and the remaining **23** are release promotion: 2 on the 25th, **14 on
-release day**, 2, 3, 2 after. Skin introductions, shop and campaign notices, maintenance posts and
-the deck-build-cup announcement all carry the hashtag.
+Measured 30 November 2026, harvested back to 21 Nov 22:15 so that **22–29 November are whole
+days** — 94 posts, **49** carrying the hashtag, **8** using the heading:
+
+| | 22 | 23 | 24 | 25 | 26 rel. | 27 | 28 | 29 |
+|---|---|---|---|---|---|---|---|---|
+| posts | 18 | 8 | 19 | 13 | 17 | 9 | 6 | 4 |
+| hashtag | 14 | 0 | 5 | 4 | 15 | 4 | 3 | 4 |
+| heading | 4 | 0 | 0 | 0 | 0 | 2 | 0 | 2 |
+
+The 8 heading posts are the run's last four on the 22nd and the four （PCC） re-posts on the 27th and
+29th. Skin introductions, shop and campaign notices, maintenance posts and the deck-build-cup
+announcement all carry the hashtag but not the heading.
+
+**Harvest to a day boundary, not to wherever the scroll stopped.** A first pass gave "45 posts, 27
+with the hashtag" from 25 Nov 18:00 — a window that starts mid-day, so the 25th came out as 2
+instead of 4, and the 26th as 14 instead of 15 because the scroll had not loaded everything. Check
+continuity before trusting a span: print the largest gaps between consecutive posts, and make sure
+they are all overnight.
 
 **Harvesting:** scroll and accumulate into a `Map` keyed by each article's `datetime`, keeping the
 longest text seen for a key — a short grab can catch a truncated article. Strip the leading
