@@ -750,3 +750,30 @@ longest text seen for a key — a short grab can catch a truncated article. Stri
 **x.com blocks cross-origin `fetch`.** Deploy verification has to run from a tab already on
 `duelmasters.editioncompass.com`, not from the X tab — from X it fails with `TypeError: Failed to
 fetch`, which looks like the site being down and is not.
+
+## PLAY'S ARENA, and the 2 December gap it exposed
+
+The in-game `PLAY'S ARENA` cup is announced as `【予告】PLAY'S ARENA「◯◯杯」近日開催！`, and the
+index holds **24** of them. The notice is a template: `news/16142`「ミノガミ杯」(October) and
+`news/16566`「うららかもも杯」(December) are **76 lines each and differ on exactly 17** — the cup
+name, the posting stamp, the three stage windows, the pack-ticket range, the BATTLE ARENA edition
+(six times), and **the format line**, which is the only substantive change: All Division then, New
+Division now. Everything else — ticket rules, five matches per entry, the 3-win and 4-win stage
+thresholds, DP殿堂 at one copy, the prize shape — is identical text, so read the format and the
+dates and take the rest from the earlier one.
+
+**Two traps found on 2 December:**
+
+- **A 【予告】 can be posted long before the thing starts, in the 16:00 slot, and be missed.**
+  `news/16566` went up **26 November 4:00 PM** — the same hour as the DMPX-04 release notices — and
+  was not on the index's first page by 2 December. The X announcement came **1 December 18:30**.
+  Checking the index's first page alone does not catch a 【予告】 that has aged off it.
+- **The notice can point at an announcement that does not exist.** `16566` says to see
+  「公式大会「BATTLE ARENA 2027 WINTER」開催告知」. A full index walk finds **no title containing
+  2027**; the **19** BATTLE ARENA notices stop at 2026AUTUMN (`news/16144`). Last time the pair went
+  up together — `16144` is stamped the same hour as `16142`. Say what the index shows; do not infer
+  anything about the tournament.
+
+**Other recurring notices counted the same way:** `【期限間近】スキン交換は…まで！` — **27** of
+them, back to `news/2062`, and **the spacing is not regular** (deadlines 2 July, 30 July, 1 October,
+3 December), so do not claim an interval.

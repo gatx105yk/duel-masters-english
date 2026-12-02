@@ -279,6 +279,10 @@ Two rules out of it:
   A size is a weaker test even when the units match, because it cannot say *which* change
   landed. If a size is used anyway, compare characters with characters: in Python,
   `len(open(p, encoding='utf-8').read())`, never `wc -c`.
+- **And keep the test string inside one tag.** A fragment that straddles markup — `the 24th` where
+  the file has `the <strong>24th</strong>` — is absent from the raw HTML and present on the page. On
+  2 December that reported one of six strings missing from a complete deploy. Either pick a run of
+  words with no emphasis in it, or strip tags and decode the entities you used before testing.
 - **Normalise whitespace in the string you test for.** The source is hard-wrapped, so a sentence
   that reads as one line has a newline and six spaces in the middle of it. On 29 November a poll
   reported one of five strings missing from a deploy that was complete, because the test string was
