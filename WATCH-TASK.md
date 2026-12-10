@@ -798,3 +798,21 @@ out of view within about a day, so anything found this way has to be written dow
 time and its reading time in the same pass. Two December items would normally have been documented
 and were not — a prize campaign with **no stated closing date or winner count**, and the survey,
 which was never in the feed at all.
+
+## Engagement figures move while you read them
+
+A view count on X climbs as you work. On 10 December the anniversary teaser read **245,680 views at
+16:44** and **246,527 at 17:00** — sixteen minutes apart. So a figure on a page needs its reading
+time, which is already the house form, and **a comparison between two posts has to come from one
+pass**, not from two readings taken at different moments.
+
+**To rank posts, read the whole window in one sweep.** The figures live in the
+`[role="group"][aria-label]` label, as `… 件のリポスト、… 件のいいね、… 件のブックマーク、…
+件の表示` — parse `件の表示` for views rather than the abbreviated `24万` in the visible text. The
+displayed text rounds; the label does not.
+
+**What the ranking showed, 28 November to 10 December, 41 posts with readable figures:** the top
+post is not an announcement but the comic, `『デュエマシティの日常』` — its 7 December instalment at
+**306,777 views**, with four of the top eight being that comic or its trailers. The anniversary
+teaser is second. **A repost-to-enter campaign's reposts are entries, not reach** (the 4 December MV
+campaign shows 7,777 reposts against 221,137 views), so never rank those against organic posts.

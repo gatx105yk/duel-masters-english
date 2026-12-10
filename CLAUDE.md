@@ -215,6 +215,22 @@ over eight days a figure rather than a sample. Three errors in one night — the
 the series paged until it looked complete, the window ending where the scrolling did — are the same
 error about where a measurement's edges are.
 
+**The two items already in front of you are the most dangerous sample.** On 10 December two rules
+already in this file were broken in a single pass, and both breaks had the same trigger. The release
+page described eight twinpact fixes as "lets its spell side be executed", generalised from the
+**two** cards read on 2 December, which were both spell-half; classifying the eight gives
+**six creature-half and two spell-half**, and seven of them are really "the half that fails the
+condition is the half that gets used". The calendar called the anniversary teaser "the most-seen post
+on the account", from the teaser and the pinned post beside it — **the only two figures on the
+screen**. Reading all 41 put a comic strip ahead of it by sixty thousand views.
+
+Neither needed a new rule: *classify the rows, do not read them* and *superlatives are checked
+against the whole series* are the first two things above. What they needed was noticing that **a
+sample of two that arrived by being visible is not a sample**. It feels like evidence, because the
+figures are real and were read carefully, and that is exactly why it passes a reading pass. The
+tell is that the sentence is about N things and the hand holds two of them: when that is true, the
+script is not optional, and it is usually four lines.
+
 **And ask which side of a boundary each figure is on.** A season change or a card change splits a
 window, and a figure from the wrong side of it reads as evidence. "Earlier" and "previous" are free;
 **"before the change" is a dated claim and costs a check.** `EDITORIAL.md` has the case, which happened
