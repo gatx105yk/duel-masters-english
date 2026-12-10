@@ -24,6 +24,7 @@ was advertised but never documented.
 
 | Source | URL | Why it is here |
 |---|---|---|
+| **PLAY'S survey form** | `dmps.takaratomy.co.jp/survey/` | **Development surveys live at their own address and never appear on the news index.** One ran 4–7 December 2026, announced in a single X post, paying two packs to everyone who answered. Nothing links to it from the feed |
 | PLAY'S columns | `dmps.takaratomy.co.jp/special/column/` | **Pre-event analysis, official deck names, rules details.** The Grand Prix time limit and the official name for the top deck were both only here |
 | Takara Tomy Mall | `takaratomymall.jp/shop/c/cDmGodart/` | **Premium art sets launch here, not through the news feed.** Made-to-order, short windows |
 | Magic Japan | `@mtgjp` | Crossovers are announced by both companies. Half the cards appear only on this account |
@@ -777,3 +778,23 @@ dates and take the rest from the earlier one.
 **Other recurring notices counted the same way:** `【期限間近】スキン交換は…まで！` — **27** of
 them, back to `news/2062`, and **the spacing is not regular** (deadlines 2 July, 30 July, 1 October,
 3 December), so do not claim an interval.
+
+
+## The news index can simply stop
+
+**10 December 2026: the newest PLAY'S notice was `news/16694` of 28 November — twelve days old.**
+Everything the game did in between went out **only as posts**: the `『Dual Place』` music video and
+its prize campaign, the `デュエマ25周年ツアー` booth, the development survey, the
+`PLAY'S ARENA` stage changes, and the seventh-anniversary teaser. The bug notice `news/10180` was
+revised twice in that window, but it is an existing page being edited, not a new one.
+
+**So "nothing on the index" is not the same as "nothing happened", and the check has to go to X.**
+To prove the index really is static rather than just slow to list, **request the article numbers
+above the newest one directly** — they climb in twos, so include the odd ones: 16695 to 16731, 37
+requests, all 404. That turns "I did not see anything new" into a statement that holds.
+
+**What this costs the site:** a post is the only citation available, and the timeline drops posts
+out of view within about a day, so anything found this way has to be written down with its posting
+time and its reading time in the same pass. Two December items would normally have been documented
+and were not — a prize campaign with **no stated closing date or winner count**, and the survey,
+which was never in the feed at all.
