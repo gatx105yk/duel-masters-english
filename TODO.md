@@ -1,6 +1,6 @@
 # Where things stand
 
-Updated 29 Oct 2026.
+Updated 15 Dec 2026.
 
 ---
 
@@ -458,12 +458,38 @@ reveal page is at **38 cards from 42 posts**. What is still open:
 - **What `Sec` and `PCC` mean** in the reveal posts. Neither is expanded in any post, and the
   rarity claim that was drafted for the reveal page was cut for being unsupported. A post-release
   in-game screen would settle it; nothing published does.
-- **The 17 December maintenance** exists only as the end of City Battle's window in `news/16632`.
-  No time, no contents. It is on the calendar as that and nothing more.
+- ~~**The 17 December maintenance** exists only as the end of City Battle's window in
+  `news/16632`. No time, no contents.~~ **Closed 15 December.** `news/32346`, posted
+  14 December 17:00, gives it as **10:00–16:00 予定** and lists its contents: 販売対応 for
+  『スーパークロニクルデッキ2027』, 『LEGEND OF PLAY'S 2027』 and 『7周年記念BOX』, 追加対応 for
+  『デッキビルダー2027 アークセット』, イベント開催準備, and the 62nd Quick Pick's card list
+  changing. On the calendar's 17 December row.
 - **The にじさんじ 7th-wave PR cards** (five revealed 23 November) and **DM26-RP4 先行公開カード**
   are both still uncovered.
 - **Quick Pick 61 has now had two pool changes inside one season** — 22 October and 26 November.
   A third would make the pool a thing worth its own page rather than a calendar note.
+
+### Opened 15 December
+
+- **Two products have been named once and never explained.** `『スーパークロニクルデッキ2027』` and
+  `『デッキビルダー2027 アークセット』` appear in `news/32346` and **nowhere else this site has
+  looked** — not in the card run, not in the 13 December stream, no notice of their own. The
+  Super Chronicle Deck in particular is a product line this site has never covered at all.
+- **The anniversary set still has no release date**, only `販売対応` in the 17 December
+  maintenance. If the 17th passes and it is on sale, the date arrives without ever having been
+  announced, which is worth recording as that rather than backfilling the row quietly.
+- **`『デュエプレフェス2027』` is a real-world event with a date and a venue and no notice page.**
+  7 March 2027, Makuhari Messe. Watch for the notice, the ticketing, and whether the two
+  記念セット versions ever get a price or a difference stated.
+- **`『BATTLE ARENA 2027 WINTER』` was confirmed in a post on 13 December**, seventeen days after a
+  notice told readers to consult its 開催告知. That 開催告知 still does not exist. If the
+  tournament runs without one ever appearing, that is the story.
+- **The 7周年記念BOX has one card and no contents list.** `《終末の時計 ザ・クロック》（PR）`.
+  Whether it is separate from the set is settled only by the headings and by `news/32346`
+  listing them on two lines — not by any statement.
+- **Nothing is published about 18 December itself.** The anniversary date is in the movie and on
+  the countdown; no event, distribution, login bonus or maintenance is announced for the day. If
+  the 18th passes with nothing, that is a finding.
 
 ---
 
