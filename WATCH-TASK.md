@@ -789,9 +789,51 @@ its prize campaign, the `デュエマ25周年ツアー` booth, the development s
 revised twice in that window, but it is an existing page being edited, not a new one.
 
 **So "nothing on the index" is not the same as "nothing happened", and the check has to go to X.**
-To prove the index really is static rather than just slow to list, **request the article numbers
-above the newest one directly** — they climb in twos, so include the odd ones: 16695 to 16731, 37
-requests, all 404. That turns "I did not see anything new" into a statement that holds.
+
+### Never probe the numbers above the newest notice. They are not in posting order
+
+**Withdrawn 15 December 2026.** This file used to say: to prove the index is static rather than slow
+to list, request the article numbers above the newest one directly — they climb in twos, so include
+the odd ones — 16695 to 16731, 37 requests, all 404, which "turns 'I did not see anything new' into a
+statement that holds."
+
+**It holds nothing.** Measured on 15 December, each date read off the page's own
+`<time datetime>`:
+
+| Notice | Posted | Number |
+|---|---|---|
+| `news/32111` | 26 November 16:00 | thirty thousand **above** the newest |
+| `news/16694` | 28 November 13:00 | the "newest" |
+| `news/16428` | **30 November 17:00** | **below** |
+| `news/16634` | **3 December 17:00** | **below** |
+| `news/32135` | 14 December 17:00 | above |
+| `news/32346` | 14 December 17:00 | above |
+
+A new notice can take a **lower** number than one already published, and the publisher is using at
+least two number blocks at once. So the 37 404s of 10 December were all real and all meaningless:
+`news/16428` and `news/16634` were on **page one of the index** the whole time, and the calendar
+published "twelve days, no new notice" with two of them sitting in plain sight. Nothing about the
+404 sweep could have found them.
+
+**The test is listing the index**, both ways, the way `check.py` does the sitemap:
+
+```js
+const r = await fetch('/news/?nocache=' + Math.random(), {cache:'reload'});
+const d = new DOMParser().parseFromString(await r.text(), 'text/html');
+[...d.querySelectorAll('a')]
+  .filter(a => /\/news\/\d{4,5}(\?|$|\/)/.test(a.getAttribute('href')||''))
+  .map(a => a.getAttribute('href').match(/\/news\/(\d+)/)[1] + ' | ' +
+            (a.innerText||a.textContent||'').replace(/\s+/g,' ').trim());
+```
+
+Two links on every page are **not** PLAY'S notices and have to be dropped: `/news/9739` (`MUSIC`)
+and a corporate `株主様限定イベント` item with a date-shaped id. Then read each notice's own page for
+its posted date rather than trusting the index's date column — the column shows the **update** date
+for `news/10180` and the **posted** date with the update in the title for `news/16684`, so it cannot
+be read consistently.
+
+**And 17:00 is the usual slot, not the only one.** Of the six above, four are 17:00, `news/32111` is
+16:00 and `news/16694` is 13:00.
 
 **What this costs the site:** a post is the only citation available, and the timeline drops posts
 out of view within about a day, so anything found this way has to be written down with its posting

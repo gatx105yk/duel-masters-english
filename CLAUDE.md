@@ -178,6 +178,28 @@ this document's own table says to read when picking up work.
 **Enumerate the source, then diff it against the site.** `check.py` does this for the sitemap, in both
 directions, for exactly this reason.
 
+**15 December.** The worst version of this is a proxy check that *feels* like a measurement. The
+calendar published "twelve days, no new notice" on 10 December, and backed it with **37 requests for
+the article numbers above the newest notice, all 404** — written up on the page as the thing that
+turns "I did not see anything new" into a claim that holds. **The numbers are not in posting order.**
+`news/16634` was posted on 3 December and `news/16694` on 28 November; `news/32111`, thirty thousand
+higher, was posted on 26 November. Two notices had gone up inside those twelve days and **both were
+on page one of the index** while the 37 requests were going out. Every 404 was real and none of them
+meant anything, because a sweep upward from the highest number cannot see a notice that takes a lower
+one.
+
+So: **a check of the neighbourhood is not a check of the thing.** The index listing was always the
+test, it is one fetch, and `WATCH-TASK.md` told the next person to do the sweep instead — that file
+now carries the withdrawal and the listing snippet. The published claim survived five days and every
+fact-check pass in them because the sweep looked like diligence; **an unusually thorough check of the wrong
+object is harder to catch than no check at all**, and the tell is that nothing in it ever reads the
+thing being claimed about.
+
+This is also the second time an id has lied here. `WATCH-TASK.md` already records that the ids
+"climb in twos" and that **`news/16308` was always two clicks away** while this file was probing for
+it. An id is an identifier. It is not a date, an order or a count, and nothing should ever be
+inferred from its size.
+
 **Sibling notices are worth diffing line against line, and it is cheap.** Fetch each, split on
 newlines, trim, drop blanks, and print the lines each has that the other does not. Done to the five
 monthly tournament notices: all 45 lines, and September through December differ from October on
