@@ -1,6 +1,6 @@
 # Where things stand
 
-Updated 15 Dec 2026.
+Updated 17 Dec 2026.
 
 ---
 
@@ -471,13 +471,14 @@ reveal page is at **38 cards from 42 posts**. What is still open:
 
 ### Opened 15 December
 
-- **Two products have been named once and never explained.** `『スーパークロニクルデッキ2027』` and
-  `『デッキビルダー2027 アークセット』` appear in `news/32346` and **nowhere else this site has
-  looked** — not in the card run, not in the 13 December stream, no notice of their own. The
-  Super Chronicle Deck in particular is a product line this site has never covered at all.
-- **The anniversary set still has no release date**, only `販売対応` in the 17 December
-  maintenance. If the 17th passes and it is on sale, the date arrives without ever having been
-  announced, which is worth recording as that rather than backfilling the row quietly.
+- ~~**Two products have been named once and never explained.**~~ **Closed 17 December.** Both got
+  notices of their own on the 16th — `news/32350` and `news/32354` — and both are on the calendar.
+  **The Super Chronicle Deck is still a product line with no page here**, and its two decks hold
+  eight new cards between them that nothing on this site describes.
+- ~~**The anniversary set still has no release date**~~ **Closed 17 December.** `news/32356`
+  gives it as `DMPB-10`, on sale from the end of the 17 December maintenance, at 150 gems a pack.
+  **The card count is still not published** — three notices and six days, and it is the last thing
+  this site asked about the pack that remains unanswered.
 - **`『デュエプレフェス2027』` is a real-world event with a date and a venue and no notice page.**
   7 March 2027, Makuhari Messe. Watch for the notice, the ticketing, and whether the two
   記念セット versions ever get a price or a difference stated.
@@ -487,9 +488,20 @@ reveal page is at **38 cards from 42 posts**. What is still open:
 - **The 7周年記念BOX has one card and no contents list.** `《終末の時計 ザ・クロック》（PR）`.
   Whether it is separate from the set is settled only by the headings and by `news/32346`
   listing them on two lines — not by any statement.
-- **Nothing is published about 18 December itself.** The anniversary date is in the movie and on
-  the countdown; no event, distribution, login bonus or maintenance is announced for the day. If
-  the 18th passes with nothing, that is a finding.
+- **Nothing is published about 18 December itself**, and this has now been measured rather than
+  assumed: every notice on the index was searched for `12月18日` on the 17th and **exactly one of
+  the thirty has it** — a Legend Battle chapter unlock at 05:00, one step of a schedule that starts
+  on the 17th. If the 18th passes with nothing of its own, that is a finding.
+- **`news/32350` was rewritten three hours after it went up**, at 20:00 on 16 December, because
+  part of its card list was wrong. **This site did not capture the earlier version.** Reading the
+  index at 17:00 on a notice evening is the only way to hold a before-copy, and that is now worth
+  doing on any evening a product notice is expected.
+- **The 7周年記念BOX contains thirty packs of the set.** That closes the separate-products question
+  and it closes it against what this site had written, so the correction is on two pages. Nothing
+  says whether the BOX's PR card can be had any other way.
+- **《反逆狼の紋章》 is DP殿堂 as of 17 December**, with a flat 300-point disenchant window to
+  28 January. The older open item about a promised DP殿堂 **lift** is a different thing and is
+  still open.
 
 ---
 
