@@ -300,6 +300,24 @@ you gathered cannot catch a notice that went up while you were writing. The publ
 **17:00 JST**. Never assert that something has not appeared at a time later than you actually
 looked. `EDITORIAL.md` has the case that made this a rule.
 
+**Read times come from a clock, never from an estimate.** This has now gone wrong three times in
+two days. On 17 December twelve per-row stamps said 17:36 through 17:55 when the last read was
+17:49. On 18 December, in the pass written to fix that, the stamps said 10:21 when the clock said
+10:10 — the fix repeated the fault. Each time the number was plausible, close, and invented: the
+work had taken a while, so a later time felt right.
+
+The rule above — never assert that something has not appeared at a time later than you actually
+looked — is the reason this matters, and it is not self-enforcing, because an estimate that is
+fifteen minutes out looks exactly like a measurement. So **call the clock before writing any stamp,
+and write that number**. If a stamp covers a span, both ends come from clock calls. A stamp is a
+claim about when evidence was gathered, and it costs a check like any other claim.
+
+**If it happens a fourth time, mechanise it**: every `Read HH:MM on <date>` and `Checked HH:MM`
+on a page edited in a session is comparable against the commit time, and a stamp later than its own
+commit is always wrong. That is a cheap check with no interpretation in it — the declared-version
+pattern again — and the only reason it is not already in `check.py` is that three occurrences is a
+pattern and four is a habit.
+
 Fact-check again **after** publishing. On this site that pass keeps finding things.
 
 ### Verify a deploy from a fresh fetch, never from the rendered page
