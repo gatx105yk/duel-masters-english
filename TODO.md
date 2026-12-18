@@ -1,6 +1,6 @@
 # Where things stand
 
-Updated 17 Dec 2026.
+Updated 18 Dec 2026.
 
 ---
 
@@ -468,6 +468,26 @@ reveal page is at **38 cards from 42 posts**. What is still open:
   are both still uncovered.
 - **Quick Pick 61 has now had two pool changes inside one season** — 22 October and 26 November.
   A third would make the pool a thing worth its own page rather than a calendar note.
+
+### Opened 18 December
+
+- **An index re-read is owed.** Takara Tomy's web server was in maintenance all morning on
+  18 December — every `dmps.takaratomy.co.jp` address redirecting to a maintenance page with no
+  window given — so **the 18th's index was never listed**. The calendar's 18 December row says
+  the absence is unmeasured rather than measured, and that has to be settled once the server is
+  back: list the index, look for anything stamped 17 or 18 December, and in particular **whether
+  either 【重要なお知らせ】 of the 17th also became a notice**.
+- **The 7周年特設サイト has never been read.** `/Anniversary_7th/`, linked from the 10:00 post on
+  the 18th. It did not open that morning. It is the first dedicated anniversary page this site has
+  seen and nothing is known about what is on it.
+- **An emergency maintenance was warned of and called off on the night of the 17th**, for system
+  security, 20:22 to 23:50, on the account only. **Do not connect it to the website outage of the
+  18th** — nothing published does, and the two are different systems on consecutive nights. If
+  anything later ties them together, that is a correction to make, not a hunch to publish now.
+- **The theme song and the (Sec) BGM reward share a title**, 『三原色 -SANGENSHOCK-』. Whether the
+  reward is the full song is not stated.
+- **The two web-shop items of 21:05 and 21:10 have no published price.** They are sold at
+  out-app-purchase.com, outside the app, and no notice mentions them.
 
 ### Opened 15 December
 

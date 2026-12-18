@@ -195,6 +195,21 @@ fact-check pass in them because the sweep looked like diligence; **an unusually 
 object is harder to catch than no check at all**, and the tell is that nothing in it ever reads the
 thing being claimed about.
 
+**18 December. A source you cannot read is not a source that says nothing.** Takara Tomy's web
+server was in maintenance all that morning, so every `dmps.takaratomy.co.jp` address — the index,
+each notice, and the `7周年特設サイト` the account had linked an hour earlier — redirected to a
+maintenance page with no window on it. **The temptation is to carry yesterday's listing forward**,
+because the previous day's measurement was thorough, recent, and said nothing was there. It does not
+carry: the index was last listed at 17:49 on the 17th, and the two `【重要なお知らせ】` posts of that
+night came after it. So for the 18th this site reports what the account said, says plainly that the
+index could not be read, and **writes the absence down as unmeasured rather than measured**. The
+re-read is owed and is in `TODO.md`.
+
+The failure mode is the same one as the id sweep above, one step further out: a check that was real
+yesterday is not a check today, and reporting it as though it were costs nothing until the day
+something did go up. When a source is unreachable, say which source, at what times, and what the
+page you got instead actually said.
+
 This is also the second time an id has lied here. `WATCH-TASK.md` already records that the ids
 "climb in twos" and that **`news/16308` was always two clicks away** while this file was probing for
 it. An id is an identifier. It is not a date, an order or a count, and nothing should ever be
