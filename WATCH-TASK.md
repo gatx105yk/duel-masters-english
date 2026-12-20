@@ -853,6 +853,20 @@ pass**, not from two readings taken at different moments.
 件の表示` — parse `件の表示` for views rather than the abbreviated `24万` in the visible text. The
 displayed text rounds; the label does not.
 
+**20 December 2026: the view count has left that label.** On the profile timeline it now reads
+`4 件の返信、1829 件のリポスト、6443 件のいいね、130 件のブックマーク` — replies, reposts, likes,
+bookmarks, **no `件の表示`**. So **a parse for `件の表示` now returns nothing and must not be read as
+a post with no views**. Reposts and likes are still there and are still comparable within one
+sweep; **views are not available from the timeline at all**, which retires view-count rankings
+until a source for them is found. Check the label's actual contents before relying on any field in
+it, because this one changed without warning and an empty parse looks like a zero.
+
+**And the search ceiling in `EDITORIAL.md` is wrong for live-mode hashtags.** Measured the same
+day: `#デュエプレ7周年` with `f=live` reached 96 posts across 92 accounts and was still loading.
+**The date range is worse than useless**: `since:2026-12-18 until:2026-12-19` returned posts from
+21:00–23:00 on 19 December. Bound a slice by reading whole hours out of the posts'
+own `<time datetime>` and keeping only the hours with loaded posts on both sides.
+
 **What the ranking showed, 28 November to 10 December, 41 posts with readable figures:** the top
 post is not an announcement but the comic, `『デュエマシティの日常』` — its 7 December instalment at
 **306,777 views**, with four of the top eight being that comic or its trailers. The anniversary

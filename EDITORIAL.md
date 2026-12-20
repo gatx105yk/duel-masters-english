@@ -148,6 +148,19 @@ That last one changes outcomes. **Rule numbers and version numbers get verified 
 X search returns six to eleven posts and stops. Scrolling does not load more — tested repeatedly,
 both orderings, with and without date ranges.
 
+**20 December 2026: that is not the ceiling in live mode on a hashtag.** `#デュエプレ7周年` with
+`f=live` reached **96 posts across 92 distinct accounts** and was **still loading** when the scroll
+loop was stopped. So the ceiling depends on the query shape, and "the search stops at eleven" must
+not be carried into a piece without testing it on that query first. What did not change is the
+conclusion drawn from it: **there is still no total**, because a search that never ends gives a
+count of what was loaded, not of what exists. Report a bounded slice — a whole hour, bracketed by
+loaded posts on both sides — or a single post's engagement.
+
+**And the date range cannot bound it.** `since:2026-12-18 until:2026-12-19` on that hashtag
+returned posts from **21:00 to 23:00 on 19 December**, a day it does not name. A date-filtered
+result that silently covers the wrong day is indistinguishable from one that works, so nothing is
+built on it. `WATCH-TASK.md` has both.
+
 **So "many players think" is unsupported here.** What replaces it: the engagement figure on a single
 post, or the count actually checked. A post with 331,000 views is evidence by itself. Four out of
 eleven is a countable observation. Neither requires pretending to a sample that does not exist.
