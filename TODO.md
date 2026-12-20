@@ -1,6 +1,6 @@
 # Where things stand
 
-Updated 18 Dec 2026.
+Updated 20 Dec 2026.
 
 ---
 
@@ -469,17 +469,34 @@ reveal page is at **38 cards from 42 posts**. What is still open:
 - **Quick Pick 61 has now had two pool changes inside one season** — 22 October and 26 November.
   A third would make the pool a thing worth its own page rather than a calendar note.
 
+### Opened 20 December
+
+- **The 7周年記念番組 of 18 December is not written up anywhere here.** Five announcements in
+  seventeen minutes, 22:06–22:23, all on the calendar now as one row. **Whether it deserves its
+  own page** is the open question: two of the five are dated 2027 events, and the broadcast itself
+  is a format this site has never covered.
+- **《宇宙 タコチュ》 has a secret mission** — casting 《スペース・ウィズイン》 rarely summons a
+  special version, clearing it for a title and supply. The set page's card table does not carry
+  this, and the 18 December 20:20 card post has flavour text the table does not have either.
+- **The three skin posts went out twice, identically.** 17 December 20:00/20:30/21:00 and
+  18 December 14:30/15:00/15:30 are byte-identical pairs; the 19th's three are different and
+  shorter. Nothing here says why, and the set page presents only the first run.
+- **『デュエプレステーション』 starts in January 2027** with no date, and **the LINE stamps have no
+  date at all**. Both need watching for a notice.
+- **BATTLE ARENA 2027 WINTER's qualifier opens 21 December with no 開催告知 ever published.** If
+  the whole tournament runs without one, that is the finding — and the 26 November notice that
+  cited it will have pointed at a page that never existed for the tournament's whole life.
+
 ### Opened 18 December
 
-- **An index re-read is owed.** Takara Tomy's web server was in maintenance all morning on
-  18 December — every `dmps.takaratomy.co.jp` address redirecting to a maintenance page with no
-  window given — so **the 18th's index was never listed**. The calendar's 18 December row says
-  the absence is unmeasured rather than measured, and that has to be settled once the server is
-  back: list the index, look for anything stamped 17 or 18 December, and in particular **whether
-  either 【重要なお知らせ】 of the 17th also became a notice**.
-- **The 7周年特設サイト has never been read.** `/Anniversary_7th/`, linked from the 10:00 post on
-  the 18th. It did not open that morning. It is the first dedicated anniversary page this site has
-  seen and nothing is known about what is on it.
+- ~~**An index re-read is owed.**~~ **Done 20 December.** The server came back. 30 notices
+  listed, each body stamp read: **18 December carried no new notice**, only `news/10180`'s 17:15
+  update, and **neither 【重要なお知らせ】 of the 17th ever became a notice**. The calendar's row
+  is now measured rather than unmeasured.
+- **The 7周年特設サイト has still never been read.** `/Anniversary_7th/`, linked from the 10:00
+  post of the 18th, and again at 12:01 and 12:04 as the home of the hashtag campaign and the
+  character vote — **it holds `/Anniversary_7th/vote/`** as well. The server is back as of
+  20 December, so this is now just undone rather than impossible.
 - **An emergency maintenance was warned of and called off on the night of the 17th**, for system
   security, 20:22 to 23:50, on the account only. **Do not connect it to the website outage of the
   18th** — nothing published does, and the two are different systems on consecutive nights. If
