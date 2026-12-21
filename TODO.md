@@ -1,6 +1,6 @@
 # Where things stand
 
-Updated 20 Dec 2026.
+Updated 22 Dec 2026.
 
 ---
 
@@ -468,6 +468,21 @@ reveal page is at **38 cards from 42 posts**. What is still open:
   are both still uncovered.
 - **Quick Pick 61 has now had two pool changes inside one season** — 22 October and 26 November.
   A third would make the pool a thing worth its own page rather than a calendar note.
+
+### Opened 22 December
+
+- **The 『アイドルマスター シャイニーカラーズ』 collaboration's first run is a hole here.** The
+  second was announced 20 December 19:30 with no date. **All 162 content pages of the index were
+  walked on the 22nd — 1,605 items — and no title names it.** A body search would be 1,605 fetches
+  and was not done; if the first run matters, that is the cost.
+- **The 「試練の塔」 notice calls this the 17th running** and this site has never counted them.
+  Same shape as the deck-build cup, where assuming a number was wrong by twenty-nine.
+- **The three skin posts have now gone out four times** — 17 Dec 20:00/20:30/21:00,
+  18 Dec 14:30/15:00/15:30 (byte-identical to the first), 19 Dec 19:30/20:00/20:30 (shorter, new
+  dialogue) and 20 Dec 17:00/17:30/18:00. Only the first run is on the set page.
+- **`DMPB-11` is デッキビルダー2027 アークセット** and had never been recorded here.
+- **Whether the in-game shop shows a set code** is unchecked, and it would settle the
+  DMPB-08/DMPB-10 disagreement that the set-code page leaves open.
 
 ### Opened 20 December
 

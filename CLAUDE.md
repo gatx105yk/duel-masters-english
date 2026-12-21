@@ -165,7 +165,16 @@ single pass and answered it, and the same mistake is available for every recurri
 said "the third run of the same campaign", because the index was paged until three of those notices
 had been found and then stopped. **Walked to the end — 171 pages, 1,850 items, 404 on page 172 — the
 index holds 32 of them**, so it was the 32nd run. **The stopping condition when enumerating a series
-is the 404, not the first plausible answer.** The same walk made two other claims countable instead
+is not the first plausible answer.**
+
+**22 December: it is not the 404 either, and that sentence sent the next walk eleven pages too
+far.** Walked again that morning: **content ends on page 162**, which holds a single item, for
+**1,605 items in all**. **Pages 163 to 173 return HTTP 200 with an empty listing**, and the first
+404 is **page 174** — so a walker that stops at the 404 reports 173 pages and eleven pages of
+nothing, and one that trusts a page-count rather than an item-count is simply wrong about where the
+index ends. **Stop at the first empty listing, and report items rather than pages.** The 404
+boundary also moves: 172 on 29 November, 174 on 22 December. Do not carry either number forward —
+re-walk, and the item counts from two walks are only comparable if the same filter produced them. The same walk made two other claims countable instead
 of assumed: the monthly tournament notices number **54 and are unbroken** (take the month out of each
 title, walk the list, every step goes back exactly one month, no gap and no repeat, `12月度` back to
 `7月度` at `news/3625`), and the build cup's `結果発表` notices stop at `news/10604` with **13 runs
