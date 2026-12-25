@@ -7,7 +7,7 @@ Run from the repository root:
     python3 check.py FILE...      # only these pages, plus the file checks
     python3 check.py --list       # the list of checks, and nothing else
     python3 check.py --prose [REF] # the prose that changed in every edited file
-    python3 check.py --selftest   # break the repo 39 ways; each must be caught
+    python3 check.py --selftest   # break the repo 40 ways; each must be caught
 
 Exit status is 0 only when no FAIL is reported. WARN never fails the run; it
 marks something a person should read. In particular **every dated table cell
@@ -1025,6 +1025,82 @@ def check_quotations(r: Report) -> None:
     r.note(f"{total} quotation(s) of another page checked word for word")
 
 
+def check_read_stamps(r: Report) -> None:
+    """A read stamp later than the commit it ships in is always wrong.
+
+    "Read 17:49 on 17 December" is a claim about when evidence was gathered,
+    and it kept being written from an estimate instead of a clock. It went
+    wrong four times in nine days: twelve per-row stamps said 17:36 through
+    17:55 when the last read was 17:49; the pass written to fix that said
+    10:21 when the clock said 10:10; and on 25 December a stamp said 13:44
+    at 13:40. Each number was plausible, close, and invented.
+
+    CLAUDE.md said to mechanise it on the fourth, because three is a pattern
+    and four is a habit. This is that check, and it has no interpretation in
+    it: take every stamp on a file this session changed, resolve its date
+    against the working tree's year, and compare it with now. A stamp in the
+    future is wrong whatever it says.
+
+    It cannot check a stamp that is merely wrong in the past -- 10:00 written
+    for a 13:00 read passes -- so it catches the direction the mistake has
+    always gone and nothing else. It only looks at changed files, because an
+    old page's stamps are a matter of record and re-checking them would fire
+    on every run forever.
+    """
+    import datetime
+    import subprocess
+
+    r.group("read stamps on files changed in this session")
+
+    try:
+        out = subprocess.run(("git", "diff", "--name-only", "HEAD",
+                              "--", "*.html", "*.md"),
+                             capture_output=True, text=True, cwd=".")
+        names = out.stdout.split() if out.returncode == 0 else None
+    except OSError:
+        names = None
+
+    if names is None or not names:
+        # No git answer, or nothing changed: fall back to every page. Old
+        # stamps are in the past and pass for free, so this costs a scan and
+        # catches the same thing -- and it is what lets --selftest exercise
+        # this check at all, since the harness runs in a copy with no git.
+        names = sorted(f for f in os.listdir(".")
+                       if f.endswith((".html", ".md")))
+        r.note("no changed files from git; every page scanned instead")
+
+    now = datetime.datetime.now()
+    months = ("January", "February", "March", "April", "May", "June", "July",
+              "August", "September", "October", "November", "December")
+    pat = re.compile(
+        r"(?:Read|Checked|read|checked)\s+(\d{1,2}):(\d{2})"
+        r"(?:\s+(?:and|to)\s+\d{1,2}:\d{2})?"
+        r"\s+on\s+(\d{1,2})\s+(" + "|".join(months) + r")")
+
+    found = 0
+    for name in sorted(names):
+        s = read(name)
+        if s.startswith(UNREADABLE):
+            continue
+        for m in pat.finditer(s):
+            hh, mm, day, month = m.groups()
+            try:
+                when = datetime.datetime(now.year, months.index(month) + 1,
+                                         int(day), int(hh), int(mm))
+            except ValueError:
+                r.ok(False, f"{name}: {m.group(0)!r} is not a real time")
+                continue
+            # A stamp for a day later in the year than today is last year's.
+            if (when - now).days > 180:
+                when = when.replace(year=now.year - 1)
+            found += 1
+            r.ok(when <= now,
+                 f"{name}: {m.group(0)!r} is not in the future"
+                 + ("" if when <= now
+                    else f" (now {now:%H:%M on %-d %B})"))
+    r.note(f"{found} stamp(s) checked against the clock")
+
+
 def check_repo(r: Report) -> None:
     r.group("repository invariants")
     r.ok(os.path.exists(OWNERSHIP),
@@ -1178,6 +1254,7 @@ def main(argv: list[str]) -> int:
     check_sitemap(r)
     check_markdown(r)
     check_quotations(r)
+    check_read_stamps(r)
     check_selftest_count(r)
     check_repo(r)
 
@@ -1214,6 +1291,13 @@ def main(argv: list[str]) -> int:
 # which meant four checks could be DELETED and it still reported all green.
 # Each entry now has to produce its own message.
 SELFTEST = [
+    # Read stamps went wrong four times in nine days, always in the same
+    # direction: a time later than the read it describes. The fourth was
+    # caught by a clock call inside the pass written to fix the third.
+    ("a read stamp later than the run that checks it",
+     "TODO.md", "Updated 25 Dec 2026.",
+     "Updated 25 Dec 2026. Read 23:59 on 31 December.",
+     "is not in the future"),
     ("a table cell disagreeing with the data file",
      "2026-10-26-raid-chart.html", "<td>290</td>", "<td>289</td>",
      "2026-10-25 games: page 289, data 290"),
@@ -1354,9 +1438,9 @@ SELFTEST = [
      DAILY, DELETE_FILE, "", "could not be read"),
     # The count in the instruction files has gone stale three times.
     ("the stated selftest count going stale",
-     "CLAUDE.md", "breaks the repository **39 ways**",
+     "CLAUDE.md", "breaks the repository **40 ways**",
      "breaks the repository **34 ways**",
-     "says '34' ways and there are 39"),
+     "says '34' ways and there are 40"),
     ("an HTML entity in a markdown file",
      "CLAUDE.md", "# Start here", "# Start here &mdash;",
      "no HTML entities outside code spans"),

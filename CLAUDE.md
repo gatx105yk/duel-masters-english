@@ -48,7 +48,7 @@ left sitting in an opening paragraph. Exit 0 means that half is clean and nothin
 `python3 check.py --list` says what it does **and what it cannot do**; read that list before
 trusting a clean run.
 
-`python3 check.py --selftest` breaks the repository **39 ways** and requires each break to
+`python3 check.py --selftest` breaks the repository **40 ways** and requires each break to
 produce its own message — run it after editing `check.py`. **That number is not yours to keep
 right.** `check.py` reads it back out of this file, out of `EDITORIAL.md` and out of its own
 docstring, and fails the run if any of the three has drifted. It was yours until 29 October and
@@ -321,11 +321,16 @@ fifteen minutes out looks exactly like a measurement. So **call the clock before
 and write that number**. If a stamp covers a span, both ends come from clock calls. A stamp is a
 claim about when evidence was gathered, and it costs a check like any other claim.
 
-**If it happens a fourth time, mechanise it**: every `Read HH:MM on <date>` and `Checked HH:MM`
-on a page edited in a session is comparable against the commit time, and a stamp later than its own
-commit is always wrong. That is a cheap check with no interpretation in it — the declared-version
-pattern again — and the only reason it is not already in `check.py` is that three occurrences is a
-pattern and four is a habit.
+**It happened a fourth time on 25 December** — a stamp of 13:44 written while the clock said
+13:40, inside the pass that was fixing the third — so it is mechanised. `check_read_stamps` takes
+every `Read HH:MM on <date>` and `Checked HH:MM` on a file the session has changed and compares it
+with the clock; a stamp in the future fails the run. It has no interpretation in it, which is the
+whole reason it was worth building.
+
+It catches the direction this mistake has always gone and no other: **a stamp that is wrong in the
+past still passes**, because nothing on disk knows when the reading happened. So the rule above —
+call the clock, write that number — is still the thing that keeps a stamp true. The check only
+catches you having drifted forward, which is what happened all four times.
 
 Fact-check again **after** publishing. On this site that pass keeps finding things.
 

@@ -314,7 +314,7 @@ sources instead of on arithmetic.
 Two rules for the script itself, both from the four tests above:
 
 - **Every check earns its place by failing on a real mutation, and the mutation has to name
-  the message it expects.** `--selftest` breaks the repository 39 ways (`check.py` checks that number against this file, `CLAUDE.md` and its own docstring, because it went stale three times while a person was keeping it). Its first version
+  the message it expects.** `--selftest` breaks the repository 40 ways (`check.py` checks that number against this file, `CLAUDE.md` and its own docstring, because it went stale three times while a person was keeping it). Its first version
   asked only whether the run exited non-zero *or printed the word WARN anywhere*, which any
   unrelated warning satisfies: **four checks could be deleted outright and it still reported
   all 17 caught.** Verified, not theorised. Each case now declares its own message and is
