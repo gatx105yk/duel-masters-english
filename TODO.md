@@ -1,6 +1,6 @@
 # Where things stand
 
-Updated 22 Dec 2026.
+Updated 25 Dec 2026.
 
 ---
 
@@ -455,6 +455,11 @@ reveal page is at **38 cards from 42 posts**. What is still open:
   characters. Watch whether a notice naming the card appears before, during or after the 26th.
   If the 26th passes with the lift unmentioned anywhere, **that silence is the story** and it
   should be written as a silence, not as a reversal.
+  **25 December: one fact for it.** `news/32379` states
+  `※現在AD殿堂入りしているカードは存在しておりません。` — **there are no AD殿堂 cards at
+  present**. That is about AD, not DP, so it does not close this item, but it is the first time
+  either list's contents have been stated outright rather than inferred, and it means the
+  `AD殿堂解除` heading in that notice sits above an empty list on purpose.
 - **What `Sec` and `PCC` mean** in the reveal posts. Neither is expanded in any post, and the
   rarity claim that was drafted for the reveal page was cut for being unsupported. A post-release
   in-game screen would settle it; nothing published does.
@@ -468,6 +473,25 @@ reveal page is at **38 cards from 42 posts**. What is still open:
   are both still uncovered.
 - **Quick Pick 61 has now had two pool changes inside one season** — 22 October and 26 November.
   A third would make the pool a thing worth its own page rather than a calendar note.
+
+### Opened 25 December
+
+- **The first シャニマス collaboration exists and its scenario is named.** A post of 21:15 on
+  23 December released part of `デュエプレ×シャニマス コラボシナリオ『２８３の決闘者』`, with a
+  long version on YouTube, marking `#シャニマス流行語大賞`; on the 24th at 12:00 every user got
+  《ジョット・ガン・ジョラゴン》 and five packs for it. **So the 22 December walk's "no index title
+  names it" stands and means only that** — the collaboration is real and the account carries it.
+  When and what the first run was is still unrecorded here.
+- **The 28 pre-change cards are unexplained.** `news/32379` names them and prints none of their
+  old text, so what any of them did before its change is not available from the notice. If the
+  event is worth a follow-up, that is the work.
+- **The twelve bug entries of 22 December are gone and this site kept only counts.** Six names in
+  `≪ ≫` and nine in `《 》`, one entry using both — but not the entries themselves. **Capture the
+  section, not just the tally**, the next time that notice grows.
+- **The bug notice's heading and body disagreed by ten minutes** on 23 December (18:25 against
+  18:15). Worth watching whether that recurs; if it does it is a pattern rather than a slip.
+- **FINAL STAGE has no date.** STAGE1 and STAGE2 each got one in a post; the round they lead to
+  does not, and neither does the tournament.
 
 ### Opened 22 December
 
