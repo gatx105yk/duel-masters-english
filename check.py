@@ -1073,7 +1073,7 @@ def check_read_stamps(r: Report) -> None:
     months = ("January", "February", "March", "April", "May", "June", "July",
               "August", "September", "October", "November", "December")
     pat = re.compile(
-        r"(?:Read|Checked|read|checked)\s+(\d{1,2}):(\d{2})"
+        r"(?:Read|Checked|read|checked)\s+(?:at\s+)?(\d{1,2}):(\d{2})"
         r"(?:\s+(?:and|to)\s+\d{1,2}:\d{2})?"
         r"\s+on\s+(\d{1,2})\s+(" + "|".join(months) + r")")
 
